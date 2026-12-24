@@ -33,7 +33,7 @@ jobs:
           curl -i -X POST https://tokenapi.caih.com/v1/chat/completions \
             -H "Content-Type: application/json" \
             -H "Authorization: Bearer $CAIH_KEY" \
-            -d '{"model": "deepseek/deepseek-v4-1-flash", "messages": [{"role": "user", "content": "hello"}], "max_tokens": 5}'
+            -d '{"model": "deepseek/deepseek-v4.1-flash-1214", "messages": [{"role": "user", "content": "hello"}], "max_tokens": 5}'
 
       - name: Run Horizon
         env:
